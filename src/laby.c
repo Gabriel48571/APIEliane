@@ -20,3 +20,15 @@ void create_laby(noeud* r,int a, int b, int n){
         create_laby(r->l, a, b, n-1);
     }
 }
+
+void free_laby(noeud* r){
+    if (r->d != NULL){
+        noeud* filsD = r->d;
+    }
+    if(r->l != NULL){
+        noeud* filsL = r->l;
+    }
+    free(r);
+    free_laby(filsD);
+    free_laby(filsL);
+}

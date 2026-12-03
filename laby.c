@@ -4,7 +4,7 @@
 #include <time.h>
 
 
-noeud* n_noeud(){
+noeud* init(){
     noeud* n = malloc(sizeof(noeud));
     n->l = NULL;
     n->d = NULL;
@@ -12,11 +12,9 @@ noeud* n_noeud(){
     return  n;
 }
 
-noeud* create_laby(int a, int b, int n){
-    noeud* r = init();
-
+noeud* create_laby(noeud* r,int a, int b, int n){
     int money = (rand() % (a - b + 1)) + b;
-
+    
 
     return 0;
 

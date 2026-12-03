@@ -14,9 +14,9 @@ noeud* init(){
 void create_laby(noeud* r,int a, int b, int n){
     r->a = (rand() % (a - b + 1)) + b;
     if(n>0){
-        noeud* d = init();
-        noeud* l = init();
-        create_laby(d, a, b, n-1);
-        create_laby(l, a, b, n-1);
+        r->d = init();
+        r->l = init();
+        create_laby(r->d, a, b, n-1);
+        create_laby(r->l, a, b, n-1);
     }
 }

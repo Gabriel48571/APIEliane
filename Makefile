@@ -6,14 +6,17 @@ build/main: build/main.o build/laby.o build/solveur.o
 build/test: build/test.o build/laby.o build/solveur.o
 	gcc -o build/test build/main.o build/laby.o build/solveur.o
 
+build/main.o : src/main.c src/laby.h
+	gcc -c -g -o build/main.o src/main.c
+
 build/laby.o: src/laby.c src/laby.h
-	gcc -o -g build/laby.o src/laby.c
+	gcc -c -g -o build/laby.o src/laby.c
 
 build/solveur.o: src/laby.c src/laby.h
-	gcc -o -g build/solveur.o src/solveur.c
+	gcc -c -g -o build/solveur.o src/solveur.c
 
 build/test.o : src/test.c src/laby.h src/solveur.h
-	gcc -o -g build/test.o src/test.c
+	gcc -c -g -o build/test.o src/test.c
 
 clean: clear
 

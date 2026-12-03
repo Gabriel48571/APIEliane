@@ -18,7 +18,7 @@ build/solveur.o: src/laby.c src/laby.h
 build/test.o : src/test.c src/laby.h src/solveur.h
 	gcc -c -g -o build/test.o src/test.c
 
-clean: clear
+clear: clean
 
 clean: 
-	@rm -f build/main build/laby.o build/solveur.o 
+	rm -f build/*

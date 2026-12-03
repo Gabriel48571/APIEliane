@@ -1,4 +1,5 @@
 #include "laby.h"
+#include <stdlib.h>
 
 noeud* n_noeud(){
     noeud* n = malloc(sizeof(noeud));

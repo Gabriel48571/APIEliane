@@ -1,6 +1,5 @@
 #include "laby.h"
 #include <stdlib.h>
-#include <stdio.h>
 #include <time.h>
 
 
@@ -12,10 +11,12 @@ noeud* init(){
     return  n;
 }
 
-noeud* create_laby(noeud* r,int a, int b, int n){
-    int money = (rand() % (a - b + 1)) + b;
-    
-
-    return 0;
-
+void create_laby(noeud* r,int a, int b, int n){
+    r->a = (rand() % (a - b + 1)) + b;
+    if(n>0){
+        noeud* d = init();
+        noeud* l = init();
+        create_laby(d, a, b, n-1);
+        create_laby(l, a, b, n-1);
+    }
 }

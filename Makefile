@@ -1,4 +1,8 @@
-all : build/main build/test
+all : build build/main build/test
+	@echo "BUILD SUCCESFULLY"
+
+build:
+	[ -d build ] || mkdir build
 
 build/main: build/main.o build/laby.o build/solveur.o
 	gcc -o build/main build/main.o build/laby.o build/solveur.o
@@ -22,7 +26,7 @@ clear: clean
 
 valgrind: build/main build/test
 	valgrind --leak-check=full --track-origins=yes build/main
-	echo " "
+	@echo " "
 	valgrind --leak-check=full --track-origins=yes build/test
 clean:
 	rm -f build/*

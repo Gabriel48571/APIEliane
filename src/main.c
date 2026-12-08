@@ -4,11 +4,11 @@
 #include "solveur.h"
 
 int main(int argc, char* argv[]){
-    srand(time(NULL));
-    //srand(0);
+    //srand(time(NULL));
+    srand(0);
     int a = 1;
-    int b = 10;
-    int n = 6;
+    int b = 100;
+    int n = 3;
     if (argc == 4){
         printf("taking custom setting...\n");
         a = atoi(argv[1]);

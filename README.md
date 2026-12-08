@@ -89,3 +89,7 @@ free(s);
   ```
   make clean
   ```
+  **Documentation** :
+  ```
+  make doc
+  ```

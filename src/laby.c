@@ -28,7 +28,7 @@ void free_laby(noeud* r){
     if(r->l != NULL){
         noeud* filsL = r->l;
     }
-    free(r);
     free_laby(filsD);
     free_laby(filsL);
+    free(r);
 }

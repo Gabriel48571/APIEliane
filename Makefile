@@ -12,7 +12,7 @@ build/main.o : src/main.c src/laby.h
 build/laby.o: src/laby.c src/laby.h
 	gcc -c -g -o build/laby.o src/laby.c
 
-build/solveur.o: src/laby.c src/laby.h
+build/solveur.o: src/solveur.c src/solveur.h
 	gcc -c -g -o build/solveur.o src/solveur.c
 
 build/test.o : src/test.c src/laby.h src/solveur.h

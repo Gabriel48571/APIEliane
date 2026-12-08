@@ -22,13 +22,13 @@ void create_laby(noeud* r,int a, int b, int n){
 }
 
 void free_laby(noeud* r){
-    if (r->d != NULL){
-        noeud* filsD = r->d;
+    noeud* fils_d = r->d;
+    noeud* fils_l = r->l;
+    if (fils_d != NULL){
+        free_laby(fils_d);
     }
-    if(r->l != NULL){
-        noeud* filsL = r->l;
+    if (fils_l){
+        free_laby(fils_l);
     }
-    free_laby(filsD);
-    free_laby(filsL);
     free(r);
 }

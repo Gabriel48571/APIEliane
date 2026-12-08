@@ -20,8 +20,8 @@ build/test.o : src/test.c src/laby.h src/solveur.h
 
 clear: clean
 
-valgrind: tests
-	valgrind --leak-check=full ./test
+valgrind: build/test
+	valgrind --leak-check=full --track-origins=yes build/test
 	
 clean:
 	rm -f build/*

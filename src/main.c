@@ -24,5 +24,6 @@ int main(int argc, char* argv[]){
         printf("%s\n",c->d ? "Left":"Droite");
         c= c->n;
     }
+    free_laby(r);
     return 0;
 }

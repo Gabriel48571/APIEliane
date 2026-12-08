@@ -20,10 +20,12 @@ int main(int argc, char* argv[]){
     score* s = solveur(r, 0);
     printf("score a: %i, score b: %i, here is the path:\n", s->player_a, s->player_b);
     lc* c = s->chemin;
-    while (c->n){
+    while (c){
         printf("%s\n",c->d ? "Left":"Droite");
         c= c->n;
     }
     free_laby(r);
+    free_lc(&s->chemin);
+    free(s);
     return 0;
 }

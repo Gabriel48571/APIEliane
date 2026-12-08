@@ -6,3 +6,5 @@ typedef struct score {lc* chemin; int player_a; int player_b;}score;
 
 
 score* solveur(noeud* r, int joueur);
+
+void free_lc(lc** lst);

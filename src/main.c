@@ -8,7 +8,7 @@ int main(int argc, char* argv[]){
     //srand(0);
     int a = 1;
     int b = 10;
-    int n = 3;
+    int n = 6;
     if (argc == 4){
         printf("taking custom setting...\n");
         a = atoi(argv[1]);

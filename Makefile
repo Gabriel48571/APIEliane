@@ -22,5 +22,6 @@ clear: clean
 
 valgrind: tests
 	valgrind --leak-check=full ./test
+	
 clean:
 	rm -f build/*

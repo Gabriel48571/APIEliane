@@ -7,17 +7,17 @@
  * @brief un noeud de l'arbre
  * Avec d qui est le chemin vers la salle de droite et l le chemin vers la salle de gauche
  */
-typedef struct noeud {struct noeud* d;struct noeud* l; int a;}noeud;
+typedef struct noeud {struct noeud* droite ;struct noeud* left; int a;}noeud;
 
 /**
  * @brief Crée un labyrinthe sous la forme d'un arbre binaire
  * 
  * @param r la racine du labyrinthe binaire
- * @param a le nombre de pièces maximum dans une pièce
- * @param b le nombre de pièces minimum dans une pièce
+ * @param min le nombre de pièces maximum dans une pièce
+ * @param max le nombre de pièces minimum dans une pièce
  * @param n le nombre de pièces du labyrinthe
  */
-void create_laby(noeud* r,int a, int b, int n);
+void create_laby(noeud* r,int min, int max, int n);
 
 /**
  * @brief initialise un noeud

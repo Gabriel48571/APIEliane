@@ -12,12 +12,12 @@ void ensure(bool cond, char *msg) {
 
 void test01(){
 	srand(0);
-	int a,b,n;
-	a = 0;
-	b = 10;
+	int min,max,n;
+	min = 0;
+	max = 10;
 	n = 3;
 	noeud* r = init();
-	create_laby(r,a,b,n);
+	create_laby(r,min,max,n);
 	score* s = solveur(r,0);
 	ensure(r != NULL, "Init didn't work");
 	ensure(s != NULL, "Solveur didnt't work");
@@ -29,12 +29,12 @@ void test01(){
 
 void test02(){
 	srand(0);
-	int a,b,n;
-	a=0;
-	b=10;
+	int min,max,n;
+	min=0;
+	max=10;
 	n=3;
 	noeud* r = init();
-	create_laby(r,a,b,n);
+	create_laby(r,min,max,n);
 	score* s =solveur(r,0);
 	ensure(s->player_a == 28, "Test02-Wrong result for player a");
 	ensure(s->player_b == 17, "Test02-Wrong result for player b");
@@ -48,12 +48,12 @@ void test02(){
 
 void test03(){
 	srand(0);
-	int a,b,n;
-	a=0;
-	b=10;
+	int min,max,n;
+	min =0;
+	max =10;
 	n=6;
 	noeud* r = init();
-	create_laby(r,a,b,n);
+	create_laby(r,min,max,n);
 	score* s =solveur(r,0);
 	ensure(s->player_a == 37, "Test03-Wrong result for player a");
 	ensure(s->player_b == 52, "Test03-Wrong result for player b");

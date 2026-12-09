@@ -4,6 +4,9 @@ all : build build/main build/test
 build:
 	[ -d build ] || mkdir build
 
+doc:
+	doxygen Doxyfile
+
 build/main: build/main.o build/laby.o build/solveur.o
 	gcc -o build/main build/main.o build/laby.o build/solveur.o
 
@@ -29,4 +32,4 @@ valgrind: build/main build/test
 	@echo " "
 	valgrind --leak-check=full --track-origins=yes build/test
 clean:
-	rm -f build/*
+	rm -f build/* doc/*

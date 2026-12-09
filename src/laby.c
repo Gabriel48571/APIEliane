@@ -7,12 +7,12 @@ noeud* init(){
     noeud* n = malloc(sizeof(noeud));
     n->left = NULL;
     n->droite = NULL;
-    n->a = 0;
+    n->argent = 0;
     return  n;
 }
 
 void create_laby(noeud* r,int min, int max, int n){
-    r->a = (rand() % (min - max + 1)) + max;
+    r->argent = (rand() % (min - max + 1)) + max;
     if(n>1){
         r->droite = init();
         r->left = init();

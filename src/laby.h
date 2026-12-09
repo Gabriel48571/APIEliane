@@ -7,7 +7,7 @@
  * @brief un noeud de l'arbre
  * Avec d qui est le chemin vers la salle de droite et l le chemin vers la salle de gauche
  */
-typedef struct noeud {struct noeud* droite ;struct noeud* left; int a;}noeud;
+typedef struct noeud {struct noeud* droite ;struct noeud* left; int argent;}noeud;
 
 /**
  * @brief Crée un labyrinthe sous la forme d'un arbre binaire

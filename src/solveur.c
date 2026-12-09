@@ -32,14 +32,14 @@ score* init_sc(){
 score* solveur(noeud* r, int joueur){
     score* droite ;
     score* left ;
-    if (r->d){
-        droite = solveur(r->d, !joueur);
+    if (r->droite){
+        droite = solveur(r->droite, !joueur);
     }
     else {
         droite = init_sc();
     }
-    if (r->l){
-        left = solveur(r->l, !joueur);
+    if (r->left){
+        left = solveur(r->left, !joueur);
     }
     else {
         left = init_sc();
@@ -49,13 +49,13 @@ score* solveur(noeud* r, int joueur){
             free_lc(&left->chemin);
             free(left);
             insert_first(&(droite->chemin), DROITE);
-            droite->player_b+=r->a;
+            droite->player_b+=r->argent;
             return droite;
         }
         free_lc(&droite->chemin);
         free(droite);
         insert_first(&(left->chemin), LEFT);
-        left->player_b+=r->a;
+        left->player_b+=r->argent;
         return left;
     }
     else {
@@ -63,13 +63,13 @@ score* solveur(noeud* r, int joueur){
             free_lc(&left->chemin);
             free(left);
             insert_first(&(droite->chemin), DROITE);
-            droite->player_a+=r->a;
+            droite->player_a+=r->argent;
             return droite;
         }
         free_lc(&droite->chemin);
         free(droite);
         insert_first(&(left->chemin), LEFT);
-        left->player_a+=r->a;
+        left->player_a+=r->argent;
         return left;
         
     }

@@ -13,7 +13,7 @@
  typedef enum direction {DROITE,LEFT}direction;
 
 /**
- * @brief 
+ * @brief Liste chaine de direction ce qui constitue le chemin
  * 
  */
  typedef struct lc {struct lc* n; direction d;}lc;
